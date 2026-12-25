@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Règles de confidentialité — Publication Le Grand SI</title>
+<style>
+  :root { color-scheme: dark; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:#101223; color:#f3f3f7;
+         margin:0; padding:48px 24px; line-height:1.7; }
+  main { max-width:720px; margin:0 auto; }
+  h1 { font-size:28px; margin:0 0 4px; }
+  .maj { color:#8b90a8; font-size:14px; margin:0 0 32px; }
+  h2 { font-size:19px; margin:34px 0 8px; color:#ffd84d; }
+  p, li { color:#c9cde0; }
+  ul { padding-left:20px; }
+  a { color:#ffd84d; }
+  footer { margin-top:52px; padding-top:20px; border-top:1px solid #2a2e4d; color:#8b90a8; font-size:14px; }
+  footer a { color:#8b90a8; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Règles de confidentialité</h1>
+  <p class="maj">Application «&nbsp;Publication Le Grand SI&nbsp;» — dernière mise à jour&nbsp;: 25 décembre 2026</p>
+
+  <h2>Ce qu'est cette application</h2>
+  <p><strong>Publication Le Grand SI</strong> est un outil privé qui met en ligne
+  les épisodes de la chaîne YouTube <a href="https://www.youtube.com/@GrandSI">Le
+  Grand SI</a>. Il s'exécute sur l'ordinateur de son propriétaire. Il n'est pas
+  distribué, n'est pas proposé au public et n'a pas d'autres utilisateurs que le
+  propriétaire de la chaîne.</p>
+
+  <h2>Données auxquelles l'application accède</h2>
+  <p>Après autorisation explicite via l'écran de consentement Google,
+  l'application utilise l'API YouTube Data v3 avec deux habilitations&nbsp;:</p>
+  <ul>
+    <li><code>youtube.upload</code> — mettre en ligne un fichier vidéo&nbsp;;</li>
+    <li><code>youtube</code> — renseigner le titre, la description, les tags, la
+      catégorie, la langue, la visibilité, la miniature et la déclaration
+      d'utilisation de l'IA de la vidéo mise en ligne.</li>
+  </ul>
+  <p>L'application lit également le nom de la chaîne connectée, uniquement pour
+  vérifier qu'elle publie au bon endroit.</p>
+
+  <h2>Ce qui est conservé, et où</h2>
+  <p>Un jeton d'accès Google est enregistré dans un fichier local sur
+  l'ordinateur du propriétaire&nbsp;: <code>token.json</code>. Il ne quitte jamais
+  cette machine.</p>
+  <p>Aucune base de données, aucun serveur, aucun hébergement tiers. Ce site ne
+  dépose aucun cookie, n'utilise aucun traceur et ne mesure pas l'audience.</p>
+
+  <h2>Ce qui n'est jamais fait</h2>
+  <ul>
+    <li>Aucune donnée n'est vendue, louée, partagée ni transmise à un tiers.</li>
+    <li>Aucune donnée de spectateur de la chaîne n'est collectée ni consultée.</li>
+    <li>Aucune donnée n'est utilisée pour de la publicité ou du profilage.</li>
+    <li>Aucune donnée obtenue via les API Google n'est utilisée pour entraîner
+      un modèle d'intelligence artificielle.</li>
+  </ul>
+
+  <h2>Services Google</h2>
+  <p>L'usage des données issues des API Google respecte la
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Google
+  API Services User Data Policy</a>, y compris ses exigences d'utilisation
+  limitée (<em>Limited Use</em>).</p>
+
+  <h2>Supprimer l'accès</h2>
+  <p>L'autorisation peut être retirée à tout moment depuis
+  <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+  Le jeton local devient alors inutilisable&nbsp;; supprimer le fichier
+  <code>token.json</code> efface toute trace de l'accès.</p>
+
+  <h2>Contact</h2>
+  <p>Pour toute question&nbsp;: <code>lamaisonmaline.contac@gmail.com</code>,
+  l'adresse d'assistance déclarée sur l'écran de consentement de
+  l'application.</p>
+
+  <footer>
+    <a href="./">Accueil</a> · <a href="./conditions.html">Conditions d'utilisation</a>
+  </footer>
+</main>
+</body>
+</html>
